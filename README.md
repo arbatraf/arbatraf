@@ -1,16 +1,14 @@
-## Hi there 👋
+## 👋 Hi, I'm Oleg
 
-<!--
-**arbatraf/arbatraf** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Laravel Backend / Full-stack Developer focused on business web applications.
 
-Here are some ideas to get you started:
+I build CRM systems, admin panels, internal tools, APIs, dashboards and automation modules for small and medium businesses.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🧰 Stack
+
+Laravel, PHP, MySQL, Redis, Vite, Yarn, GitHub, Nginx, MoonShine, Blade/Vue, REST API.
+
+### 🔒 About my work
+
+Most of my production repositories are private due to commercial reasons.  
+Public activity reflects active development work on private Laravel projects.
