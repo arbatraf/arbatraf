@@ -8,6 +8,12 @@ I build CRM systems, admin panels, internal tools, APIs, dashboards and automati
 
 Laravel, PHP, MySQL, Redis, Vite, Yarn, GitHub, Nginx, MoonShine, Blade/Vue, REST API.
 
+### 💼 Business background
+
+I have hands-on experience in e-commerce, business operations, product management and process optimization.
+
+This helps me build practical software for real business needs: order management, admin workflows, CRM logic, reporting, integrations and internal automation.
+
 ### 🔒 About my work
 
 Most of my production repositories are private due to commercial reasons.  
